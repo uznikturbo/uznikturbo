@@ -29,6 +29,7 @@ Python Backend & Automation Developer · Systems & CLI Tooling Enthusiast
 #### Systems & CLI (`Rust` / `PowerShell`)
 - **[lrc-player](https://github.com/uznikturbo/lrc-player)** — Terminal audio player with synchronized pixel-art LRC lyrics
 - **[microbar](https://github.com/uznikturbo/microbar)** — Lightweight utility written in Rust
+- **[lite-fm](https://github.com/uznikturbo/lite-fm)** — Lightweight file manager written in Rust without GUI Frameworks
 - **[trustedinstaller-ps1](https://github.com/uznikturbo/trustedinstaller-ps1)** — PowerShell script utility
 
 #### Fullstack & Backend
